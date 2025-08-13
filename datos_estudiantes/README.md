@@ -9,5 +9,5 @@ git remote add origin https://github.com/ascarrunzlj/proy2p_pandas2.git
 
 ## pasos
 -1. git init
--2. git status
+-2. git status //se usa cualquier rato
 -3. git add
